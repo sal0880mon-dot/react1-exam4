@@ -6,7 +6,10 @@ import Layout from './pages/Layout'
 import Auth from './pages/Auth'
 import Login from './pages/Login'
 import TodoListUsers from './pages/TodoListUsers'
-
+import AcynsTodoList from './pages/AcynsTodoList'
+import Count from './pages/Count'
+import TodoListWithZustand from './pages/TodoListWithZustand'
+import AsyncTodoListWithZustand from './pages/AsyncTodoListWithZustand'
 
 const App = () => {
 
@@ -32,8 +35,24 @@ const App = () => {
           element: <Login />
         },
         {
+          path: 'count',
+          element: <Count />
+        },
+        {
+          path: 'todozus',
+          element: <TodoListWithZustand />
+        },
+        {
+          path: 'asynctodozus',
+          element: <AsyncTodoListWithZustand />
+        },
+        {
           path: 'users',
           element: <Auth><TodoListUsers/></Auth>
+        },
+        {
+          path: 'todoList',
+          element: <Auth><AcynsTodoList/></Auth>
         },
         {
           path: '*',
